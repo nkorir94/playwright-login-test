@@ -1,0 +1,18 @@
+{
+  "name": "playwright-login-test",
+  "version": "1.0.0",
+  "description": "Playwright data-driven login tests with Allure reports and Excel integration.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright test && npx allure generate allure-results --clean -o allure-report && npx allure open allure-report"
+  },
+  "author": "Naomy Korir",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "allure-playwright": "^2.14.0",
+    "xlsx": "^0.18.5"
+  }
+}
